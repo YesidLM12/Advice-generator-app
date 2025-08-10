@@ -1,0 +1,72 @@
+:root {
+  --Blue-200: hsl(193, 38%, 86%);
+  --Green-300: hsl(150, 100%, 66%);
+
+  --Blue-600: hsl(217, 19%, 38%);
+  --Blue-900: hsl(217, 19%, 24%);
+  --Blue-950: hsl(218, 23%, 16%);
+  --font: "Manrope";
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--Blue-950);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 35rem;
+  background-color: var(--Blue-900);
+  border-radius: 1rem;
+  padding: 3rem 2rem;
+  gap: 2rem;
+}
+
+.id {
+  color: var(--Green-300);
+  font-size: 1.4rem;
+}
+
+.advice {
+  color: var(--Blue-200);
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.divider {
+  margin: 2.5rem 1rem;
+}
+
+.circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -2rem;
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--Green-300);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.icon {
+  width: 2rem;
+}
+
+.circle:hover {
+  box-shadow: 0 0 2rem var(--Green-300);
+}
